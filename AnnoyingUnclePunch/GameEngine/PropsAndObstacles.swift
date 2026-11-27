@@ -133,7 +133,7 @@ public class PropsAndObstacles {
         boxNode.position = SCNVector3(0, 1.0, 0)
         houseNode.addChildNode(boxNode)
         
-        let roofGeo = SCNPyramid(width: 2.8, length: 2.8, height: 1.1)
+        let roofGeo = SCNPyramid(width: 2.8, height: 1.1, length: 2.8)
         let roofMat = SCNMaterial()
         roofMat.diffuse.contents = UIColor(hex: "#2E7D32")
         roofGeo.firstMaterial = roofMat

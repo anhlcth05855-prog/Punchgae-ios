@@ -94,7 +94,7 @@ public class PunchGloveNode: SCNNode {
             // Add titanium spikes around knuckles
             let spikePositions: [(Float, Float)] = [(-0.15, 0.15), (0.15, 0.15), (-0.15, -0.15), (0.15, -0.15), (0, 0.25)]
             for (sx, sy) in spikePositions {
-                let spikeGeo = SCNPyramid(width: 0.12, length: 0.12, height: 0.25)
+                let spikeGeo = SCNPyramid(width: 0.12, height: 0.25, length: 0.12)
                 spikeGeo.firstMaterial?.diffuse.contents = skin.accentUIColor
                 spikeGeo.firstMaterial?.metalness.contents = 0.9
                 let spikeNode = SCNNode(geometry: spikeGeo)

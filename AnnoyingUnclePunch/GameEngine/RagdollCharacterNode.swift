@@ -229,8 +229,8 @@ public class RagdollCharacterNode: SCNNode {
             
         case .giantBoss, .humanPyramidBase, .humanPyramidTop:
             let slightBreathing = SCNAction.sequence([
-                SCNAction.scale(to: config.scale * 1.04, duration: 0.6),
-                SCNAction.scale(to: config.scale, duration: 0.6)
+                SCNAction.scale(to: CGFloat(config.scale * 1.04), duration: 0.6),
+                SCNAction.scale(to: CGFloat(config.scale), duration: 0.6)
             ])
             self.runAction(SCNAction.repeatForever(slightBreathing))
         }
@@ -292,8 +292,8 @@ public class RagdollCharacterNode: SCNNode {
             
         } else {
             let flinch = SCNAction.sequence([
-                SCNAction.moveBy(x: punchDirection.x * 0.4, y: 0.2, z: punchDirection.z * 0.4, duration: 0.1),
-                SCNAction.moveBy(x: -punchDirection.x * 0.4, y: -0.2, z: -punchDirection.z * 0.4, duration: 0.2)
+                SCNAction.moveBy(x: CGFloat(punchDirection.x * 0.4), y: 0.2, z: CGFloat(punchDirection.z * 0.4), duration: 0.1),
+                SCNAction.moveBy(x: CGFloat(-punchDirection.x * 0.4), y: -0.2, z: CGFloat(-punchDirection.z * 0.4), duration: 0.2)
             ])
             self.runAction(flinch)
         }

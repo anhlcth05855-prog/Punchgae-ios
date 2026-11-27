@@ -136,7 +136,7 @@ public class ParticleEffects {
         let count = 8
         for i in 0..<count {
             let starNode = SCNNode()
-            let starGeo = SCNPyramid(width: 0.2, length: 0.2, height: 0.2)
+            let starGeo = SCNPyramid(width: 0.2, height: 0.2, length: 0.2)
             starGeo.firstMaterial?.diffuse.contents = (i % 2 == 0) ? UIColor.systemYellow : UIColor.systemOrange
             starGeo.firstMaterial?.emission.contents = UIColor.systemYellow
             starNode.geometry = starGeo
