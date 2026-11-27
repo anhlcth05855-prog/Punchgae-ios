@@ -47,7 +47,7 @@ public class GameEngine: NSObject, SCNPhysicsContactDelegate {
         sunNode.light?.shadowSampleCount = 4
         sunNode.light?.shadowColor = UIColor.black.withAlphaComponent(0.35)
         sunNode.position = SCNVector3(5, 12, 6)
-        sunNode.look(at: SCNVector3(0, 1, -5))
+        sunNode.look(at: SCNVector3(0, 1, -5), up: SCNVector3(0, 1, 0), localFront: SCNVector3(0, 0, -1))
         scene.rootNode.addChildNode(sunNode)
         
         let ambientNode = SCNNode()

@@ -169,7 +169,7 @@ public class PunchGloveNode: SCNNode {
         let distance = sqrt(punchDirection.x * punchDirection.x + punchDirection.y * punchDirection.y + punchDirection.z * punchDirection.z)
         
         // Orient entire arm towards target
-        self.look(at: targetWorldPosition)
+        self.look(at: targetWorldPosition, up: SCNVector3(0, 1, 0), localFront: SCNVector3(0, 0, -1))
         
         // Max extension reach
         let maxReach: Float = min(distance, 9.5 * reachMultiplier)

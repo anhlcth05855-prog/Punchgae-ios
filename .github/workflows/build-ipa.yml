@@ -21,15 +21,17 @@ jobs:
 
       - name: Build App (Unsigned for Sideloading)
         run: |
+          set -o pipefail
           xcodebuild clean build \
             -project AnnoyingUnclePunch.xcodeproj \
             -scheme AnnoyingUnclePunch \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build \
-            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="-" \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log || (echo "=== XCODEBUILD FAILED. LAST 100 LINES ===" && tail -n 100 build.log && exit 1)
 
       - name: Package .app into .ipa
         run: |
@@ -44,3 +46,11 @@ jobs:
           name: AnnoyingUnclePunch-IPA
           path: AnnoyingUnclePunch.ipa
           retention-days: 14
+
+      - name: Upload Build Log on Failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+          retention-days: 7
