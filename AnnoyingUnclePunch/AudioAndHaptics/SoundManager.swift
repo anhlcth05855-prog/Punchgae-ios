@@ -100,34 +100,32 @@ public final class SoundManager {
         let subchunk2Size = sampleCount * 2 // 16-bit = 2 bytes
         let chunkSize = 36 + subchunk2Size
         
+        func appendLE<T: FixedWidthInteger>(_ value: T) {
+            var val = value.littleEndian
+            withUnsafeBytes(of: &val) { data.append(contentsOf: $0) }
+        }
+        
         // RIFF header
         data.append(contentsOf: [0x52, 0x49, 0x46, 0x46]) // "RIFF"
-        data.append(withUnsafeBytes(of: chunkSize.littleEndian) { Data($0) })
+        appendLE(chunkSize)
         data.append(contentsOf: [0x57, 0x41, 0x56, 0x45]) // "WAVE"
         
         // "fmt " chunk
         data.append(contentsOf: [0x66, 0x6D, 0x74, 0x20]) // "fmt "
-        let subchunk1Size: Int32 = 16
-        data.append(withUnsafeBytes(of: subchunk1Size.littleEndian) { Data($0) })
-        let audioFormat: Int16 = 1 // PCM
-        data.append(withUnsafeBytes(of: audioFormat.littleEndian) { Data($0) })
-        let numChannels: Int16 = 1 // Mono
-        data.append(withUnsafeBytes(of: numChannels.littleEndian) { Data($0) })
-        let sampleRateInt: Int32 = Int32(self.sampleRate)
-        data.append(withUnsafeBytes(of: sampleRateInt.littleEndian) { Data($0) })
-        let byteRate: Int32 = sampleRateInt * 2
-        data.append(withUnsafeBytes(of: byteRate.littleEndian) { Data($0) })
-        let blockAlign: Int16 = 2
-        data.append(withUnsafeBytes(of: blockAlign.littleEndian) { Data($0) })
-        let bitsPerSample: Int16 = 16
-        data.append(withUnsafeBytes(of: bitsPerSample.littleEndian) { Data($0) })
+        appendLE(Int32(16))                        // Subchunk1Size (16 for PCM)
+        appendLE(Int16(1))                         // AudioFormat (1 for PCM)
+        appendLE(Int16(1))                         // NumChannels (1 for Mono)
+        appendLE(Int32(self.sampleRate))           // SampleRate
+        appendLE(Int32(self.sampleRate) * 2)       // ByteRate
+        appendLE(Int16(2))                         // BlockAlign
+        appendLE(Int16(16))                        // BitsPerSample
         
         // "data" chunk
         data.append(contentsOf: [0x64, 0x61, 0x74, 0x61]) // "data"
-        data.append(withUnsafeBytes(of: subchunk2Size.littleEndian) { Data($0) })
+        appendLE(subchunk2Size)
         
         for sample in samples {
-            data.append(withUnsafeBytes(of: sample.littleEndian) { Data($0) })
+            appendLE(sample)
         }
         
         return data
