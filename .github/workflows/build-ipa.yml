@@ -7,6 +7,9 @@ on:
     branches: [ "main", "master" ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     name: Build AnnoyingUnclePunch IPA
@@ -30,7 +33,19 @@ jobs:
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY="" 2>&1 | tee build.log || (echo "=== XCODEBUILD FAILED. LAST 100 LINES ===" && tail -n 100 build.log && exit 1)
+            CODE_SIGN_IDENTITY="" 2>&1 | tee build.log
+
+      - name: Report Error & Push Log on Failure
+        if: failure()
+        run: |
+          ERR=$(grep -i "error:" build.log | head -n 5 | tr '\r\n' ' ')
+          echo "::error title=Xcode Compilation Error::$ERR"
+          git checkout -b build-logs-latest
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f build.log
+          git commit -m "Build log failure [skip ci]"
+          git push -f origin build-logs-latest
 
       - name: Package .app into .ipa
         run: |
