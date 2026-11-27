@@ -55,7 +55,8 @@ public class GameState: ObservableObject {
     public init() {
         let defaults = UserDefaults.standard
         let savedLevel = defaults.integer(forKey: "saved_currentLevelNumber")
-        self.currentLevelNumber = savedLevel > 0 ? savedLevel : 1
+        let startingLevel = savedLevel > 0 ? savedLevel : 1
+        self.currentLevelNumber = startingLevel
         
         let savedCoins = defaults.object(forKey: "saved_coins") as? Int
         self.coins = savedCoins ?? 150 // Starting starter bonus!
@@ -83,7 +84,7 @@ public class GameState: ObservableObject {
         self.soundEnabled = defaults.object(forKey: "saved_soundEnabled") as? Bool ?? true
         self.hapticsEnabled = defaults.object(forKey: "saved_hapticsEnabled") as? Bool ?? true
         
-        let initialLevel = LevelProvider.getLevel(number: currentLevelNumber > 0 ? currentLevelNumber : 1)
+        let initialLevel = LevelProvider.getLevel(number: startingLevel)
         self.activeLevelData = initialLevel
         self.totalUnclesInLevel = initialLevel.uncles.count
     }
