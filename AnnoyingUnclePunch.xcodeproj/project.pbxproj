@@ -1,0 +1,383 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100012C00000100000001 /* AnnoyingUnclePunchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200012C00000100000001 /* AnnoyingUnclePunchApp.swift */; };
+		A00100022C00000100000001 /* GloveSkin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200022C00000100000001 /* GloveSkin.swift */; };
+		A00100032C00000100000001 /* LevelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200032C00000100000001 /* LevelData.swift */; };
+		A00100042C00000100000001 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200042C00000100000001 /* GameState.swift */; };
+		A00100052C00000100000001 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200052C00000100000001 /* SoundManager.swift */; };
+		A00100062C00000100000001 /* HapticFeedbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200062C00000100000001 /* HapticFeedbackManager.swift */; };
+		A00100072C00000100000001 /* ParticleEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200072C00000100000001 /* ParticleEffects.swift */; };
+		A00100082C00000100000001 /* PropsAndObstacles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200082C00000100000001 /* PropsAndObstacles.swift */; };
+		A00100092C00000100000001 /* RagdollCharacterNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200092C00000100000001 /* RagdollCharacterNode.swift */; };
+		A001000A2C00000100000001 /* PunchGloveNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002000A2C00000100000001 /* PunchGloveNode.swift */; };
+		A001000B2C00000100000001 /* LevelBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002000B2C00000100000001 /* LevelBuilder.swift */; };
+		A001000C2C00000100000001 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002000C2C00000100000001 /* GameEngine.swift */; };
+		A001000D2C00000100000001 /* GameSceneRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002000D2C00000100000001 /* GameSceneRepresentable.swift */; };
+		A001000E2C00000100000001 /* HUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002000E2C00000100000001 /* HUDView.swift */; };
+		A001000F2C00000100000001 /* LevelWinOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002000F2C00000100000001 /* LevelWinOverlayView.swift */; };
+		A00100102C00000100000001 /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200102C00000100000001 /* ShopView.swift */; };
+		A00100112C00000100000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200112C00000100000001 /* SettingsView.swift */; };
+		A00100122C00000100000001 /* MainGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200122C00000100000001 /* MainGameView.swift */; };
+		A00100132C00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00200132C00000100000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00300012C00000100000001 /* AnnoyingUnclePunch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnnoyingUnclePunch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00200012C00000100000001 /* AnnoyingUnclePunchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnoyingUnclePunchApp.swift; sourceTree = "<group>"; };
+		A00200002C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00200022C00000100000001 /* GloveSkin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GloveSkin.swift; sourceTree = "<group>"; };
+		A00200032C00000100000001 /* LevelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelData.swift; sourceTree = "<group>"; };
+		A00200042C00000100000001 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		A00200052C00000100000001 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		A00200062C00000100000001 /* HapticFeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticFeedbackManager.swift; sourceTree = "<group>"; };
+		A00200072C00000100000001 /* ParticleEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticleEffects.swift; sourceTree = "<group>"; };
+		A00200082C00000100000001 /* PropsAndObstacles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PropsAndObstacles.swift; sourceTree = "<group>"; };
+		A00200092C00000100000001 /* RagdollCharacterNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RagdollCharacterNode.swift; sourceTree = "<group>"; };
+		A002000A2C00000100000001 /* PunchGloveNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PunchGloveNode.swift; sourceTree = "<group>"; };
+		A002000B2C00000100000001 /* LevelBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelBuilder.swift; sourceTree = "<group>"; };
+		A002000C2C00000100000001 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		A002000D2C00000100000001 /* GameSceneRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSceneRepresentable.swift; sourceTree = "<group>"; };
+		A002000E2C00000100000001 /* HUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDView.swift; sourceTree = "<group>"; };
+		A002000F2C00000100000001 /* LevelWinOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelWinOverlayView.swift; sourceTree = "<group>"; };
+		A00200102C00000100000001 /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		A00200112C00000100000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A00200122C00000100000001 /* MainGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainGameView.swift; sourceTree = "<group>"; };
+		A00200132C00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00400012C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00500012C00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				A00500022C00000100000001 /* AnnoyingUnclePunch */,
+				A00500072C00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00500022C00000100000001 /* AnnoyingUnclePunch */ = {
+			isa = PBXGroup;
+			children = (
+				A00500032C00000100000001 /* App */,
+				A00500042C00000100000001 /* Models */,
+				A00500052C00000100000001 /* AudioAndHaptics */,
+				A00500062C00000100000001 /* GameEngine */,
+				A00500082C00000100000001 /* Views */,
+				A00200132C00000100000001 /* Assets.xcassets */,
+			);
+			path = AnnoyingUnclePunch;
+			sourceTree = "<group>";
+		};
+		A00500032C00000100000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00200012C00000100000001 /* AnnoyingUnclePunchApp.swift */,
+				A00200002C00000100000001 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A00500042C00000100000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00200022C00000100000001 /* GloveSkin.swift */,
+				A00200032C00000100000001 /* LevelData.swift */,
+				A00200042C00000100000001 /* GameState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00500052C00000100000001 /* AudioAndHaptics */ = {
+			isa = PBXGroup;
+			children = (
+				A00200052C00000100000001 /* SoundManager.swift */,
+				A00200062C00000100000001 /* HapticFeedbackManager.swift */,
+			);
+			path = AudioAndHaptics;
+			sourceTree = "<group>";
+		};
+		A00500062C00000100000001 /* GameEngine */ = {
+			isa = PBXGroup;
+			children = (
+				A00200072C00000100000001 /* ParticleEffects.swift */,
+				A00200082C00000100000001 /* PropsAndObstacles.swift */,
+				A00200092C00000100000001 /* RagdollCharacterNode.swift */,
+				A002000A2C00000100000001 /* PunchGloveNode.swift */,
+				A002000B2C00000100000001 /* LevelBuilder.swift */,
+				A002000C2C00000100000001 /* GameEngine.swift */,
+			);
+			path = GameEngine;
+			sourceTree = "<group>";
+		};
+		A00500082C00000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A002000D2C00000100000001 /* GameSceneRepresentable.swift */,
+				A002000E2C00000100000001 /* HUDView.swift */,
+				A002000F2C00000100000001 /* LevelWinOverlayView.swift */,
+				A00200102C00000100000001 /* ShopView.swift */,
+				A00200112C00000100000001 /* SettingsView.swift */,
+				A00200122C00000100000001 /* MainGameView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00500072C00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00300012C00000100000001 /* AnnoyingUnclePunch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00600012C00000100000001 /* AnnoyingUnclePunch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00700012C00000100000001 /* Build configuration list for PBXNativeTarget "AnnoyingUnclePunch" */;
+			buildPhases = (
+				A00800012C00000100000001 /* Sources */,
+				A00400012C00000100000001 /* Frameworks */,
+				A00900012C00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AnnoyingUnclePunch;
+			productName = AnnoyingUnclePunch;
+			productReference = A00300012C00000100000001 /* AnnoyingUnclePunch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00A00012C00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A00600012C00000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A00700022C00000100000001 /* Build configuration list for PBXProject "AnnoyingUnclePunch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00500012C00000100000001;
+			productRefGroup = A00500072C00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00600012C00000100000001 /* AnnoyingUnclePunch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00900012C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100132C00000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00800012C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100012C00000100000001 /* AnnoyingUnclePunchApp.swift in Sources */,
+				A00100022C00000100000001 /* GloveSkin.swift in Sources */,
+				A00100032C00000100000001 /* LevelData.swift in Sources */,
+				A00100042C00000100000001 /* GameState.swift in Sources */,
+				A00100052C00000100000001 /* SoundManager.swift in Sources */,
+				A00100062C00000100000001 /* HapticFeedbackManager.swift in Sources */,
+				A00100072C00000100000001 /* ParticleEffects.swift in Sources */,
+				A00100082C00000100000001 /* PropsAndObstacles.swift in Sources */,
+				A00100092C00000100000001 /* RagdollCharacterNode.swift in Sources */,
+				A001000A2C00000100000001 /* PunchGloveNode.swift in Sources */,
+				A001000B2C00000100000001 /* LevelBuilder.swift in Sources */,
+				A001000C2C00000100000001 /* GameEngine.swift in Sources */,
+				A001000D2C00000100000001 /* GameSceneRepresentable.swift in Sources */,
+				A001000E2C00000100000001 /* HUDView.swift in Sources */,
+				A001000F2C00000100000001 /* LevelWinOverlayView.swift in Sources */,
+				A00100102C00000100000001 /* ShopView.swift in Sources */,
+				A00100112C00000100000001 /* SettingsView.swift in Sources */,
+				A00100122C00000100000001 /* MainGameView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00B00012C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDEFINED_VARIABLES = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A00B00022C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDEFINED_VARIABLES = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A00B00032C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AnnoyingUnclePunch/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.game.AnnoyingUnclePunch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00B00042C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AnnoyingUnclePunch/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.game.AnnoyingUnclePunch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00700012C00000100000001 /* Build configuration list for PBXNativeTarget "AnnoyingUnclePunch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00B00032C00000100000001 /* Debug */,
+				A00B00042C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00700022C00000100000001 /* Build configuration list for PBXProject "AnnoyingUnclePunch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00B00012C00000100000001 /* Debug */,
+				A00B00022C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A00A00012C00000100000001 /* Project object */;
+}
